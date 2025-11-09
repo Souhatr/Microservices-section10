@@ -10,4 +10,6 @@ import lombok.NoArgsConstructor;
 public class ParfumDto {
     private Long id;
     private String NomParfum;
+    private String marqCode;
+    private String marqName;
 }

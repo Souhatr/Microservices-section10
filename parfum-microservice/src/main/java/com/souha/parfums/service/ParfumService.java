@@ -1,7 +1,8 @@
 package com.souha.parfums.service;
 
+import com.souha.parfums.dto.APIResponseDto;
 import com.souha.parfums.dto.ParfumDto;
 
 public interface ParfumService {
-    ParfumDto getParfumById(Long id);
+    APIResponseDto getParfumById(Long id);
 }
