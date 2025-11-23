@@ -24,10 +24,6 @@ spring:
               uri: lb://PARFUM
               predicates:
                 - Path= /api/parfums/**
-  eureka:
-    client:
-      service-url:
-        defaultZone: 'http://localhost:8761/eureka/'
 management:
   endpoints:
     web:
@@ -37,5 +33,10 @@ management:
     gateway:
       access: unrestricted
 eureka:
-  instance:
-    prefer-ip-address: true
+  client:
+    register-with-eureka: true
+    fetchRegistry: true
+    serviceUrl:
+      defaultZone: ${DISCOVERY_SERVICE_URL:http://localhost:8761/eureka}
+      instance:
+        prefer-ip-address: true
