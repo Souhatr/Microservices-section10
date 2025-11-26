@@ -1,8 +1,13 @@
 server:
   port: 8090
 spring:
+  rabbitmq:
+    host: "localhost"
+    port: 5672
+    username: "guest"
+    password: "guest"
   profiles:
-    active: "prod"
+    active: "default"
   config:
     import: optional:configserver:${CONFIG_SERVICE_URL:http://localhost:9999}
   application:
